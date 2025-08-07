@@ -188,7 +188,7 @@ async function main() {
   try {
     
     
-    console.log('\n📝 Creating sample metadata structure...');
+    console.log('\n📝 Creating metadata structure...');
     await createTokenMetadata();
     
     console.log('\n⚠️  Ready to launch!');

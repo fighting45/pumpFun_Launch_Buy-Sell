@@ -16,6 +16,3 @@ module.exports = {
   sellAmountToken:process.env.SELL_AMOUNT_TOKEN
 
 };
-
-
-console.log(this.walletPrivateKey);
