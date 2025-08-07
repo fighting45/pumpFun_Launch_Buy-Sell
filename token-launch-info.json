@@ -1,0 +1,20 @@
+{
+  "mint": "9ZJR84ZR8P5Y7QjMbwj8JhA1KV3YcwWxcX9MPEtKeunt",
+  "creator": "A1YrqK6SUgr1mKDLx88sy992BCx4EAGSkbAsre34tgPz",
+  "signature": "9TjrVMHVhxtk7wKxY9EfZW8GjgPgY3q99yFo1oP7MYHNMRMPyVkcwBNfvcPq464sY6iACxoakrFrSafjkhPFTY9",
+  "bondingCurve": {
+    "virtualTokenReserves": "1069470394772023",
+    "virtualSolReserves": "30099009900",
+    "realTokenReserves": "46570394772023",
+    "realSolReserves": "99009900",
+    "complete": false
+  },
+  "timestamp": "2025-08-07T10:13:47.455Z",
+  "config": {
+    "name": "CoolCoin",
+    "symbol": "CC",
+    "uri": "https://gateway.pinata.cloud/ipfs/bafybeidrscqigi5zoa5trbzt527ovdfkykqg72cfote3lka3ykhkcetnwe",
+    "initialBuyAmountSOL": 0.1,
+    "slippage": 0.05
+  }
+}

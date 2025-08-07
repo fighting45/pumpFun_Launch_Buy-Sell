@@ -1,0 +1,25 @@
+{
+  "name": "pumpfun",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "createPool": "node src/createPool.js",
+    "buy": "node src/buy.js",
+    "sell": "node src/sell.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.31.1",
+    "@pump-fun/pump-sdk": "^1.9.5",
+    "@pump-fun/pump-swap-sdk": "^1.3.0",
+    "@solana/web3.js": "^1.98.4",
+    "bn": "^1.0.5",
+    "bs58": "^4.0.1",
+    "dotenv": "^17.2.1"
+  }
+}
