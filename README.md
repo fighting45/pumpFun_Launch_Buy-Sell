@@ -40,27 +40,27 @@ cp .env.example .env
 Open the .env file and fill in the values:
 
 ```env
-RPC_URL=https://devnet.helius-rpc.com/?api-key=9791f6d5-d58a-46cc-8b4f-1a815c1c6ce6
-WALLET_PRIVATE_KEY=57nCLKVJbgsAZdk8JRhDtqphZ8BEr6wXM7HPpiVXbM3njvC9fd1xgc9vFMdxL3jYzPQT5KyVk82YZn7TPT8Z5fqa
-NETWORK=devnet
+RPC_URL=
+WALLET_PRIVATE_KEY=
+NETWORK=
 
 # Variables to create pool
-INITIAL_BUY_AMOUNT_SOL=0.1
+INITIAL_BUY_AMOUNT_SOL=
 
 # Global variables
-SLIPPAGE=0.5
+SLIPPAGE=
 
 # Token MetaData configurations
-NAME=coolCoin
-SYMBOL=CC
-IMAGE_URI=https://gateway.pinata.cloud/ipfs/bafybeidrscqigi5zoa5trbzt527ovdfkykqg72cfote3lka3ykhkcetnwe
-EXTERNAL_URL=www.twitter.com
-DESCRIPTION=This is a coolcoins description!
+NAME=
+SYMBOL=
+IMAGE_URI=
+EXTERNAL_URL=
+DESCRIPTION=
 
 # For buy/sell transactions
-SLIPPAGE=2
-BUY_AMOUNT_SOL=0.1
-SELL_AMOUNT_TOKEN=100
+SLIPPAGE=
+BUY_AMOUNT_SOL=
+SELL_AMOUNT_TOKEN=
 ```
 
 ### 4. Create Token and Launch Pool
